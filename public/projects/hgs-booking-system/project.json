@@ -1,0 +1,46 @@
+{
+  "slug": "hgs-booking-system",
+  "name": "HGS Booking System: multi-business shuttle and taxi booking platform",
+  "cat": "Platforms",
+  "tagline": "Built one booking platform that runs six shuttle and taxi businesses, from website booking to card payment to driver dispatch.",
+  "result": "Six businesses now take online bookings and card payments up to a year ahead, from one admin panel, instead of phone calls and an outside booking form.",
+  "stack": [
+    "Next.js",
+    "Docker",
+    "PostgreSQL",
+    "Redis"
+  ],
+  "date": "2026-11",
+  "featured": false,
+  "live": true,
+  "url": "https://houstontogalvestonshuttles.com/",
+  "ask": false,
+  "meta": [
+    [
+      "Type",
+      "Client project, production"
+    ],
+    [
+      "Role",
+      "Lead engineer"
+    ],
+    [
+      "Client",
+      "Shuttle and taxi operator, Houston, Texas"
+    ],
+    [
+      "Built in",
+      "2–3 weeks"
+    ],
+    [
+      "Live since",
+      "November 2026"
+    ],
+    [
+      "Status",
+      "Live in production"
+    ]
+  ],
+  "what": "A multi-tenant booking platform for six transport businesses owned by one client, combining online bookings, card payments, centralized administration, and driver dispatch.",
+  "links": []
+}

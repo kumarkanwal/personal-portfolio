@@ -1,0 +1,51 @@
+{
+  "slug": "hk-wholesale-accessories",
+  "name": "HK Wholesale Accessories: trade catalogue website",
+  "cat": "Websites",
+  "tagline": "A trade-only catalogue site for an Australian wholesale supplier: browse the range by category, open a product, and send an enquiry, with no public pricing.",
+  "result": "Retailers can browse a 124-product catalogue online and send a trade enquiry straight from any product page.",
+  "stack": [
+    "PHP",
+    "JavaScript",
+    "PostgreSQL",
+    "Redis",
+    "Custom API"
+  ],
+  "date": "2026-11",
+  "featured": false,
+  "live": true,
+  "url": "",
+  "ask": false,
+  "meta": [
+    [
+      "Type",
+      "Client project, production"
+    ],
+    [
+      "Role",
+      "Lead engineer"
+    ],
+    [
+      "Client",
+      "Wholesale supplier, Canberra, ACT"
+    ],
+    [
+      "Built in",
+      "2–3 weeks"
+    ],
+    [
+      "Pricing",
+      "Enquiry only, no public prices"
+    ]
+  ],
+  "what": "A website for a wholesale supplier of retail accessories, selling to convenience stores, petrol stations, supermarkets, newsagents and other authorised retailers. It presents the full catalogue (lighters, rolling papers, filters and tips, cream chargers, gas and fluids, and receipt rolls) and turns browsing into trade enquiries.",
+  "problem": "The business sells to approved trade customers only and does not publish prices, so a normal online shop does not fit. Retailers still need to see the range and know who to contact. The site has to show every product clearly while keeping the conversation with the supplier.",
+  "built": [
+    "Product catalogue with category filters, so a retailer can go straight to lighters, rolling papers, filters and tips, cream chargers, gas and fluids, or receipt rolls.",
+    "Product cards and detail pages with an Enquire button in place of a price, because the business does not publish pricing.",
+    "Enquiry form that captures name, business name, email, phone, enquiry type and message, so each lead arrives with what the supplier needs to follow up.",
+    "Wholesale-only messaging across the site, including a trade notice on the contact page about licensing and supply requirements.",
+    "Home, Products, About and Contact pages with a consistent brand, and a Call Us button in the header."
+  ],
+  "links": []
+}

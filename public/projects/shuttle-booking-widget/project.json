@@ -1,0 +1,53 @@
+{
+  "slug": "shuttle-booking-widget",
+  "name": "Embeddable shuttle booking widget",
+  "cat": "Widgets",
+  "tagline": "A booking form any website can add with two lines of code: search departures, pick a seat or a private car, and pay, without leaving the page.",
+  "result": "Houston To Galveston Shuttles replaced its old third-party booking form, and customers now book and pay for airport-to-cruise-port rides directly on the company's own site.",
+  "stack": [
+    "PHP",
+    "JavaScript",
+    "PostgreSQL",
+    "Redis",
+    "Custom API",
+    "Square"
+  ],
+  "date": "2026-11",
+  "featured": false,
+  "live": true,
+  "url": "https://houstontogalvestonshuttles.com/online-reservation.php",
+  "ask": false,
+  "meta": [
+    [
+      "Type",
+      "Client project, production"
+    ],
+    [
+      "Role",
+      "Lead engineer"
+    ],
+    [
+      "Client",
+      "Shuttle operator, Houston, Texas"
+    ],
+    [
+      "Built in",
+      "2–3 weeks"
+    ],
+    [
+      "Live since",
+      "November 2026"
+    ],
+    [
+      "Payments",
+      "Square"
+    ]
+  ],
+  "what": "A lightweight, embeddable shuttle booking widget that allows customers to search departures, select shared or private transportation, and complete payments directly on the host website.",
+  "links": [],
+  "built": [
+    "Frontend widget written in JavaScript and embedded on the host website.",
+    "PHP backend, connected to the widget through an API.",
+    "PostgreSQL database, with Redis in front of it to keep responses fast."
+  ]
+}

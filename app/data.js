@@ -64,7 +64,7 @@ export const STACK = [
   {n:"Linux",        i:"linux/linux-original",                k:"Infra & tooling"}
 ];
 
-export const CATS = ["AI agents","N8N & Automation","Websites","Products","Plugins"];
+export const CATS = ["AI agents","N8N & Automation","Websites","Products","Plugins","Widgets","Platforms"];
 
 export const EXPERIENCE = [
   {

@@ -1,0 +1,52 @@
+{
+  "slug": "city-cars-booking-plugin",
+  "name": "City Cars taxi booking plugin",
+  "cat": "Plugins",
+  "tagline": "A booking plugin added to a UK taxi firm's existing website: enter the journey, see the route and a price for each vehicle, and confirm, with every booking emailed to the operator.",
+  "result": "Customers get a fare for every vehicle type the moment they enter a journey, and each booking reaches the operator as one complete email with the route, vehicle, fare and driver notes.",
+  "stack": [
+    "PHP",
+    "JavaScript",
+    "PostgreSQL",
+    "Redis",
+    "Custom API",
+    "Google Maps API"
+  ],
+  "date": "2026-11",
+  "featured": false,
+  "live": true,
+  "url": "",
+  "ask": false,
+  "meta": [
+    [
+      "Type",
+      "Client project, production"
+    ],
+    [
+      "Role",
+      "Lead engineer"
+    ],
+    [
+      "Client",
+      "Taxi operator, Bedford, UK"
+    ],
+    [
+      "Built in",
+      "2–3 weeks"
+    ],
+    [
+      "Payments",
+      "Pay in car supported"
+    ]
+  ],
+  "what": "A booking plugin built into City Cars' existing website. The website was already in place; this project added the online booking to it. The customer enters their contact details, pickup, drop-off, date and time. The plugin draws the route on a map, works out the distance and journey time, and prices each vehicle class for that trip. After a booking summary and payment choice, the operator receives a new-booking email.",
+  "built": [
+    "Three-step booking flow: trip details, vehicle choice, then booking summary and payment.",
+    "Google Maps route preview showing the distance and journey time for the pickup and drop-off.",
+    "A price for each vehicle class (saloon, estate, 8-seater minivan) for the actual route, with the passenger and luggage limits shown on each option.",
+    "Passenger and bag selectors on the vehicle step, so the customer only books a car that fits.",
+    "Optional notes for the driver, such as a flight number or meet-and-greet instructions.",
+    "New-booking email to the operator with the customer, route, vehicle, fare, payment status (including pay in car) and driver notes."
+  ],
+  "links": []
+}
