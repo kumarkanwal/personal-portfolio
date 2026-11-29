@@ -5,16 +5,16 @@
   "tagline": "A trade-only catalogue site for an Australian wholesale supplier: browse the range by category, open a product, and send an enquiry, with no public pricing.",
   "result": "Retailers can browse a 124-product catalogue online and send a trade enquiry straight from any product page.",
   "stack": [
-    "PHP",
+    "HTML",
+    "CSS",
     "JavaScript",
-    "PostgreSQL",
-    "Redis",
-    "Custom API"
+    "PHP",
+    "SQL"
   ],
   "date": "2026-11",
   "featured": false,
   "live": true,
-  "url": "",
+  "url": "https://hkwholesaleaccessories.com.au/",
   "ask": false,
   "meta": [
     [
