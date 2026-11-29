@@ -15,7 +15,7 @@
   "date": "2026-11",
   "featured": false,
   "live": true,
-  "url": "",
+  "url": "https://citycarsbedford.co.uk/book-a-taxi-in-bedford/",
   "ask": false,
   "meta": [
     [
@@ -48,5 +48,10 @@
     "Optional notes for the driver, such as a flight number or meet-and-greet instructions.",
     "New-booking email to the operator with the customer, route, vehicle, fare, payment status (including pay in car) and driver notes."
   ],
-  "links": []
+  "links": [
+    [
+      "Company website",
+      "https://citycarsbedford.co.uk/"
+    ]
+  ]
 }
