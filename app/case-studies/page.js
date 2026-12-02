@@ -1,0 +1,4 @@
+import ContentCards from "../components/ContentCards";
+import { getCaseStudies } from "../lib/articles";
+export function generateMetadata() { return { title: "Case Studies — Kanwal Kumar", description: "Case studies on AI, automation and engineering.", alternates: { canonical: "/case-studies" }, robots: { index: getCaseStudies().length > 0, follow: true }, openGraph: { title: "Case Studies — Kanwal Kumar", description: "Case studies on AI, automation and engineering.", url: "/case-studies" } }; }
+export default function CaseStudies() { const items = getCaseStudies(); return <section className="wrap band band--flat"><p className="eyebrow">Work / Case Studies</p><h1>Case studies.</h1><p className="lede articles-intro">Challenges, solutions and results from real projects.</p>{items.length ? <ContentCards items={items} type="case-studies" /> : <p className="article-list">No case studies published yet. Check back soon.</p>}</section>; }

@@ -51,6 +51,8 @@ export default function Nav() {
           <span />
         </button>
         <div className={`nav__links${menuOpen ? " open" : ""}`}>
+          <Link href="/articles" onClick={closeMenu}>Articles</Link>
+          <Link href="/case-studies" onClick={closeMenu}>Case Studies</Link>
           <Link href="/#about" onClick={closeMenu}>About</Link>
           <Link href="/#stack" onClick={closeMenu}>Stack</Link>
           <Link href="/#experience" onClick={closeMenu}>Experience</Link>

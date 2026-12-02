@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import RelatedContent from "../../components/RelatedContent";
 import ProjectDetail from "../../components/ProjectDetail";
 import { getProject, getProjects } from "../../lib/content";
 
@@ -27,5 +28,5 @@ export default async function ProjectPage({ params }) {
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) notFound();
-  return <ProjectDetail project={project} />;
+  return <><ProjectDetail project={project} /><div className="wrap"><RelatedContent item={project} type="projects" /></div></>;
 }
