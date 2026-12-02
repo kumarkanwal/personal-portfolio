@@ -37,6 +37,7 @@ export const STACK = [
 
   {n:"OpenAI API",   si:"openai/888888",   k:"AI & agents"},
   {n:"LangChain",    si:"langchain",                       k:"AI & agents"},
+  {n:"LangGraph",    si:"langgraph",                       k:"AI & agents"},
   {n:"RAG / vector search", mono:"RAG",                       k:"AI & agents"},
   {n:"Prompt evaluation",   mono:"EVAL",                      k:"AI & agents"},
 
@@ -49,6 +50,7 @@ export const STACK = [
   {n:"Node.js",      i:"nodejs/nodejs-original",              k:"Backend & data"},
   {n:"FastAPI",      i:"fastapi/fastapi-original",            k:"Backend & data"},
   {n:"PostgreSQL",   i:"postgresql/postgresql-original",      k:"Backend & data"},
+  {n:"MongoDB",      i:"mongodb/mongodb-original",            k:"Backend & data"},
   {n:"Redis",        i:"redis/redis-original",                k:"Backend & data"},
   {n:"Supabase",     i:"supabase/supabase-original",          k:"Backend & data"},
 
