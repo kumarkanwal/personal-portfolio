@@ -1,0 +1,41 @@
+{
+  "slug": "innoventix360-agency",
+  "name": "Innoventix360: agency website",
+  "cat": "Websites",
+  "tagline": "A website for our AI automation and digital services agency, bringing its services, portfolio and contact options together.",
+  "result": "Visitors can explore the agency’s services and packages, view its work and get in touch through the website or WhatsApp.",
+  "stack": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS"
+  ],
+  "date": "2026-12",
+  "featured": false,
+  "live": true,
+  "url": "https://www.innoventix360.com/",
+  "ask": false,
+  "meta": [
+    [
+      "Type",
+      "Agency website"
+    ],
+    [
+      "Agency",
+      "Innoventix360"
+    ],
+    [
+      "Status",
+      "Live"
+    ]
+  ],
+  "what": "The online home for Innoventix360, an agency offering AI automation, web development and digital marketing services.",
+  "problem": "The agency needs a clear place for prospective clients to understand its services, explore its work and start a conversation.",
+  "built": [
+    "Home, About, Services and Portfolio pages presenting the agency and its work.",
+    "Service descriptions and pricing packages that help visitors explore their options.",
+    "WhatsApp and contact calls to action throughout the site.",
+    "A website assistant and an interactive FAQ to help visitors find information."
+  ],
+  "links": []
+}
