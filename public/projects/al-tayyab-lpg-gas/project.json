@@ -1,8 +1,8 @@
 {
   "slug": "al-tayyab-lpg-gas",
-  "name": "Al Tayyab LPG Gas: local service website",
+  "name": "Al Tayyab LPG Gas: website and local marketing",
   "cat": "Websites",
-  "tagline": "A responsive website for a Karachi LPG business: customers check their delivery area and request a cylinder pickup, refill and delivery on WhatsApp.",
+  "tagline": "A responsive website for a Karachi LPG business where customers request a cylinder pickup, refill and delivery on WhatsApp, plus ongoing management of its Google Business Profile and social media.",
   "result": "Customers can go from checking their area to sending a refill request on WhatsApp, from any page and on any screen size.",
   "stack": [
     "Astro",
@@ -18,29 +18,35 @@
   "meta": [
     [
       "Type",
-      "Client project, production"
+      "Client project, ongoing"
+    ],
+    [
+      "Role",
+      "Website developer, Google Business Profile and social media manager"
     ],
     [
       "Client",
       "LPG refill and delivery business, Karachi"
     ],
     [
-      "Ordering",
-      "WhatsApp or phone"
+      "Working since",
+      "December 2026"
     ],
     [
-      "Status",
-      "Live"
+      "Ordering",
+      "WhatsApp or phone"
     ]
   ],
-  "what": "A website for Al Tayyab LPG Gas, a Karachi business that picks up empty LPG cylinders, refills them and delivers them back to the customer's door. It covers the services, the delivery areas, safety guidance and how to book.",
+  "what": "A website for Al Tayyab LPG Gas, a Karachi business that picks up empty LPG cylinders, refills them and delivers them back to the customer's door. It covers the services, the delivery areas, safety guidance and how to book. I developed the website and continue to work with the business on its online visibility, managing its Google Business Profile and social media accounts.",
   "problem": "Someone who has run out of gas wants to know two things quickly: do you deliver to my area, and how do I order? LPG prices also change regularly, so a fixed-price online checkout does not fit. The site has to answer the area question, then hand the customer to a WhatsApp conversation where the price and timing are confirmed.",
   "built": [
     "WhatsApp-based ordering: buttons across the site open a chat with a message already started, ready for the customer to add their area.",
     "Refill request form that collects name, phone number, area and service, then opens WhatsApp with those details filled in.",
     "Service areas page listing DHA Phases 2–8, Clifton Blocks 1–9, Bath Island, Gizri and other parts of Karachi, with an area check on WhatsApp.",
     "Local SEO foundations: location-focused page titles and descriptions, LocalBusiness and FAQ structured data, canonical URLs, a sitemap, and customer guides on refilling, safety and delivery.",
-    "Responsive layout for phones, tablets and desktops, with the WhatsApp and call buttons near the top of the page on mobile."
+    "Responsive layout for phones, tablets and desktops, with the WhatsApp and call buttons near the top of the page on mobile.",
+    "Google Business Profile management, to help the business get found by people searching for LPG in Karachi.",
+    "Social media account management, to keep the business visible and bring in new customers."
   ],
   "links": []
 }
